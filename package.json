@@ -76,5 +76,5 @@
     "ratchet": "node scripts/ci/ratchet.js",
     "test": "node --test \"tests/**/*.test.ts\""
   },
-  "version": "1.20.0"
+  "version": "1.21.0"
 }
